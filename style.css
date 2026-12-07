@@ -1,0 +1,130 @@
+:root {
+  --accent: #0f766e;
+  --text: #1f2937;
+  --border: #e5e7eb;
+  --space: 1rem;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--text);
+  background: white;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a { color: var(--accent); text-decoration: none; }
+
+/* Menuja */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space);
+  padding: 0 2rem;
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+nav ul { display: flex; gap: var(--space); list-style: none; }
+nav a:hover { text-decoration: underline; }
+.logo img { height: 70px; width: auto; display: block; }
+
+/* Faqja qysh doket */
+main { flex: 1; width: 100%; max-width: 900px; margin: 0 auto; padding: 2rem var(--space); }
+
+.hero { text-align: center; padding: 3rem 0; }
+.hero p { margin: var(--space) 0 2rem; }
+
+/* butonat */
+.button, button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover, .button:hover { background: #115e59; }
+
+/* kutiat ne home page */
+.features { display: flex; flex-wrap: wrap; gap: var(--space); }
+.features article {
+  flex: 1 1 200px;
+  padding: var(--space);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+/* format */
+.form-box {
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.form-box h1 { text-align: center; margin-bottom: var(--space); }
+.form-box p { text-align: center; }
+
+form { display: flex; flex-direction: column; gap: 0.5rem; margin: var(--space) 0; }
+form label { font-size: 0.9rem; font-weight: 600; margin-top: 0.5rem; }
+form label:has(input[type=checkbox]),
+form label:has(input[type=radio]) { font-weight: normal; }
+form button { width: 100%; margin-top: var(--space); }
+
+input:not([type=radio]):not([type=checkbox]), select {
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+input:focus, select:focus {
+  outline: 2px solid var(--accent);
+  border-color: var(--accent);
+}
+
+fieldset { display: flex; gap: var(--space); border: none; }
+legend { font-weight: 600; }
+
+/* Show/Hide password button */
+.toggle {
+  background: none;
+  color: var(--accent);
+  padding: 0;
+  margin-top: 0;
+  width: auto;
+  align-self: flex-start;
+  text-decoration: underline;
+}
+
+input[type=checkbox], input[type=radio] { accent-color: var(--accent); }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: var(--space);
+  background: white;
+  border-top: 1px solid var(--border);
+}
+
+/* Ipedi */
+@media (max-width: 900px) {
+  nav { padding: 0 1rem; }
+  main { padding: 1.5rem var(--space); }
+}
+
+/* Telefoni */
+@media (max-width: 600px) {
+  nav { justify-content: center; padding: 0.5rem 1rem; }
+  nav ul { flex-wrap: wrap; justify-content: center; }
+  .logo img { height: 56px; }
+}

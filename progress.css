@@ -1,0 +1,34 @@
+.page-head { margin-bottom: 1.5rem; }
+.page-head p { color: #6b7280; }
+
+.stats { display: flex; flex-wrap: wrap; gap: var(--space); margin-bottom: var(--space); }
+.stats article {
+  flex: 1 1 150px;
+  text-align: center;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: var(--space);
+}
+.stats h2 { color: var(--accent); font-size: 2rem; }
+.stats p { color: #6b7280; font-size: 0.9rem; }
+
+.overview, .top-habit {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: var(--space);
+  margin-bottom: var(--space);
+}
+.overview h2, .top-habit h2 { margin-bottom: 0.75rem; font-size: 1.1rem; }
+
+.row { display: flex; align-items: center; gap: var(--space); margin-bottom: 0.5rem; }
+.row label { flex: 0 0 110px; }
+.row progress { flex: 1; height: 1rem; accent-color: var(--accent); }
+
+.quote {
+  padding: var(--space);
+  background: white;
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+}

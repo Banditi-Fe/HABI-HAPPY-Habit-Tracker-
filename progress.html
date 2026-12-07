@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habi-Happy | Progress</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="progress.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Habi-Happy logo">
+      </a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="habits.html">Habits</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Your Progress</h1>
+      <p>See how you're doing.</p>
+    </section>
+
+    <section class="stats">
+      <article>
+        <h2 id="completion-rate">0%</h2>
+        <p>Completion rate</p>
+      </article>
+      <article>
+        <h2 id="day-streak">0</h2>
+        <p>Day streak</p>
+      </article>
+      <article>
+        <h2 id="active-habits">0</h2>
+        <p>Active habits</p>
+      </article>
+      <article>
+        <h2 id="total-completions">0</h2>
+        <p>Total completions</p>
+      </article>
+    </section>
+
+    <section class="overview">
+      <h2>This week</h2>
+      <div id="habit-overview"></div>
+    </section>
+
+    <aside class="top-habit">
+      <h2>Top habit</h2>
+      <p id="top-habit-text">Complete a habit to see your top habit.</p>
+    </aside>
+
+    <aside class="quote">
+      <p id="streak-message"></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>2026 Habi-Happy</p>
+  </footer>
+
+  <script src="habit-data.js"></script>
+  <script src="progress.js"></script>
+</body>
+</html>

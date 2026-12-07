@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habi-Happy | Habits</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="habits.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo"><img src="logo.png" alt="Habi-Happy logo"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="habits.html">Habits</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Your Habits</h1>
+      <p>Build better habits, one day at a time.</p>
+      <p id="week-label" class="week-label"></p>
+    </section>
+
+    <section class="add-habit">
+      <form id="habit-form">
+        <input type="text" id="habit-name" placeholder="Enter a new habit" aria-label="New habit" maxlength="50" required>
+          <select id="habit-category" aria-label="Category">
+          <option>Health</option>
+          <option>Study</option>
+          <option>Work</option>
+          <option>Other</option>
+        </select>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="habit-list" id="habit-list"></section>
+
+    <aside class="quote">
+      <p>Small steps make big changes.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>2026 Habi-Happy</p>
+  </footer>
+
+  <script src="habit-data.js"></script>
+  <script src="habits.js"></script>
+</body>
+</html>
