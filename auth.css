@@ -1,0 +1,24 @@
+.auth-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.auth-main .form-box { width: 100%; }
+.auth-form { text-align: left; }
+.auth-form .toggle { margin-top: -0.25rem; }
+.auth-form .check-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: normal;
+}
+.auth-form .check-label input { accent-color: var(--accent); }
+.form-message { min-height: 1.5rem; color: var(--accent); }
+
+@media (max-width: 600px) {
+  .auth-main { padding: 1.5rem var(--space); }
+  .auth-main .form-box { padding: 1.5rem; }
+}
