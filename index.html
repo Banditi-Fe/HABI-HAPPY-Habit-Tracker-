@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Habi-Happy | Home</title>
   <link rel="stylesheet" href="style.css">
-  <script src="js/slider.js"></script>
-  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="slider.js" defer></script>
 </head>
 <body>
   <header>
     <nav>
       <a href="index.html" class="logo"><img src="logo.png" alt="Habi-Happy logo"></a>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="habits.html">Habits</a></li>
         <li><a href="progress.html">Progress</a></li>
         <li><a href="login.html">Login</a></li>
@@ -22,45 +22,84 @@
     </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>Build habits that stick</h1>
-      <p>Track your daily habits and watch your streaks grow.</p>
-      <a href="register.html" class="button">Get started</a>
+  <main class="home-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="eyebrow">Small steps. Real progress.</p>
+        <h1 id="hero-title">Build habits that stick</h1>
+        <p>Track your daily habits and watch your streaks grow.</p>
+        <a href="register.html" class="button">Get started</a>
+      </div>
     </section>
 
-    <section class="slider">
-  <button type="button" id="prev" aria-label="Previous slide">&lt;</button>
-  <div class="slides">
-    <article class="slide active">
-      <h2>Start small</h2>
-      <p>One tiny habit a day beats a big plan you never follow.</p>
-    </article>
-    <article class="slide">
-      <h2>Stay consistent</h2>
-      <p>Missing one day is fine. Just don't miss two.</p>
-    </article>
-    <article class="slide">
-      <h2>Celebrate wins</h2>
-      <p>Every checked box is progress. Notice it.</p>
-    </article>
-  </div>
-  <button type="button" id="next" aria-label="Next slide">&gt;</button>
-</section>
+    <section class="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="eyebrow">A little every day</p>
+        <h2 id="features-title">Make room for better routines</h2>
+        <p>Keep your focus simple and your progress easy to see.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-card__number" aria-hidden="true">01</span>
+          <h3>Track daily</h3>
+          <p>Check off your habits in seconds and keep your day moving.</p>
+          <a href="habits.html">Go to your habits <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="feature-card feature-card--highlight">
+          <span class="feature-card__number" aria-hidden="true">02</span>
+          <h3>See your progress</h3>
+          <p>Follow your streaks over time and notice the small wins.</p>
+          <a href="progress.html">View your progress <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="feature-card">
+          <span class="feature-card__number" aria-hidden="true">03</span>
+          <h3>Keep it simple</h3>
+          <p>Choose what matters to you and build a routine at your pace.</p>
+          <a href="register.html">Start with one habit <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
 
-    <section class="features">
-      <article>
-        <h2>Track daily</h2>
-        <p>Check off your habits in seconds.</p>
-      </article>
-      <article>
-        <h2>See progress</h2>
-        <p>Follow your streaks over time.</p>
-      </article>
-      <article>
-        <h2>Stay simple</h2>
-        <p>No clutter, just your habits.</p>
-      </article>
+    <section class="slider-section" aria-labelledby="slider-title">
+      <div class="section-heading section-heading--slider">
+        <p class="eyebrow">Find your rhythm</p>
+        <h2 id="slider-title">One good choice at a time</h2>
+        <p>There’s no perfect routine. Just the next small step.</p>
+      </div>
+      <div class="slider" aria-roledescription="carousel" aria-label="Habit inspiration">
+        <div class="slides" aria-live="polite">
+          <article class="slide active" aria-roledescription="slide" aria-label="1 of 3">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="A notebook and pen ready for a daily plan">
+            <div class="slide__caption">
+              <p class="eyebrow">Start small</p>
+              <h3>One tiny habit can change your day.</h3>
+            </div>
+          </article>
+          <article class="slide" aria-roledescription="slide" aria-label="2 of 3" hidden>
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="A person taking a quiet moment to pause and reset">
+            <div class="slide__caption">
+              <p class="eyebrow">Stay consistent</p>
+              <h3>Progress grows when you keep showing up.</h3>
+            </div>
+          </article>
+          <article class="slide" aria-roledescription="slide" aria-label="3 of 3" hidden>
+            <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="A notebook with a weekly plan and calendar">
+            <div class="slide__caption">
+              <p class="eyebrow">Celebrate progress</p>
+              <h3>Every checked box is a win worth noticing.</h3>
+            </div>
+          </article>
+        </div>
+        <div class="slider__controls">
+          <button type="button" id="prev" class="slider__arrow" aria-label="Previous slide">←</button>
+          <div class="slider__dots" role="group" aria-label="Choose a slide">
+            <button type="button" class="slider__dot active" aria-label="Show slide 1" aria-current="true"></button>
+            <button type="button" class="slider__dot" aria-label="Show slide 2"></button>
+            <button type="button" class="slider__dot" aria-label="Show slide 3"></button>
+          </div>
+          <button type="button" id="next" class="slider__arrow" aria-label="Next slide">→</button>
+        </div>
+      </div>
     </section>
   </main>
 
